@@ -1,0 +1,18 @@
+[project]
+site_name = "Introdução à Computação"
+site_description = "Materiais, exemplos e exercícios de programação em Python."
+site_url = "https://miguelruda.github.io/MAC0115/"
+language = "pt-BR"
+extra_css = ["stylesheets/extra.css"]
+extra_javascript = ["javascripts/python-runner.js"]
+nav = [
+  { "Início" = "index.md" },
+  { "Aulas" = [
+    { "01 — Introdução à programação" = "aulas/01-introducao.md" },
+    { "02 — Variáveis e tipos" = "aulas/02-variaveis.md" },
+  ] },
+  { "Exercícios" = "exercicios/index.md" },
+]
+[project.theme]
+variant = "modern"
+features = ["navigation.instant", "navigation.sections"]

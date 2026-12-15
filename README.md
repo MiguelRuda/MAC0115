@@ -1,37 +1,24 @@
-# JupyterLite Demo
+# Introdução à Computação — MAC0115
 
-[![lite-badge](https://jupyterlite.rtfd.io/en/latest/_static/badge.svg)](https://jupyterlite.github.io/demo)
+Site didático com conteúdo em Markdown e exemplos de Python editáveis e executáveis diretamente no navegador.
 
-JupyterLite deployed as a static site to GitHub Pages, for demo purposes.
+## Tecnologias
+- Zensical para gerar o site.
+- Pyodide para executar Python no navegador via WebAssembly.
+- GitHub Pages para hospedagem e GitHub Actions para publicação automática.
 
-## ✨ Try it in your browser ✨
+## Desenvolvimento local
+Requer Python 3.11 ou superior.
 
-➡️ **https://jupyterlite.github.io/demo**
+    python3 -m venv .venv
+    source .venv/bin/activate
+    pip install -e .
+    zensical serve
 
-![github-pages](https://user-images.githubusercontent.com/591645/120649478-18258400-c47d-11eb-80e5-185e52ff2702.gif)
+## Publicação
+O workflow em .github/workflows/deploy.yml compila o site e publica no GitHub Pages a cada push na branch main. Em Settings > Pages, selecione GitHub Actions como origem de publicação.
 
-## Requirements
+Endereço esperado: https://miguelruda.github.io/MAC0115/
 
-JupyterLite is being tested against modern web browsers:
-
-- Firefox 90+
-- Chromium 89+
-
-## Deploy your JupyterLite website on GitHub Pages
-
-Check out the guide on the JupyterLite documentation: https://jupyterlite.readthedocs.io/en/latest/quickstart/deploy.html
-
-## Further Information and Updates
-
-For more info, keep an eye on the JupyterLite documentation:
-
-- How-to Guides: https://jupyterlite.readthedocs.io/en/latest/howto/index.html
-- Reference: https://jupyterlite.readthedocs.io/en/latest/reference/index.html
-
-This template provides the Pyodide kernel (`jupyterlite-pyodide-kernel`), the JavaScript kernel (`jupyterlite-javascript-kernel`), and the p5 kernel (`jupyterlite-p5-kernel`), along with other
-optional utilities and extensions to make the JupyterLite experience more enjoyable. See the
-[`requirements.txt` file](requirements.txt) for a list of all the dependencies provided.
-
-For a template based on the Xeus kernel, see the [`jupyterlite/xeus-python-demo` repository](https://github.com/jupyterlite/xeus-python-demo)
-
-
+## Observações
+O código é executado no navegador do estudante com Pyodide. A primeira execução baixa o runtime. O estado Python é compartilhado entre células enquanto a página permanece aberta. A execução não envia automaticamente respostas ao professor. Nem todos os pacotes Python convencionais funcionam no WebAssembly.

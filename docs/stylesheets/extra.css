@@ -1,0 +1,15 @@
+:root { --python-accent:#2563eb; --python-border:var(--md-default-fg-color--lightest); }
+.home-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1rem; margin:1.5rem 0; }
+.home-card { display:flex; flex-direction:column; gap:.55rem; padding:1.1rem; border:1px solid var(--python-border); border-radius:.8rem; color:var(--md-default-fg-color)!important; text-decoration:none!important; transition:border-color 160ms ease,transform 160ms ease; }
+.home-card:hover { border-color:var(--python-accent); transform:translateY(-2px); }
+.home-card__eyebrow { color:var(--python-accent); font-size:.7rem; font-weight:700; letter-spacing:.08em; }
+.home-card strong { font-size:1.05rem; }
+.home-card span:last-child { color:var(--md-default-fg-color--light); font-size:.85rem; }
+.python-cell { margin:1.25rem 0 1.75rem; overflow:hidden; border:1px solid var(--python-border); border-radius:.8rem; background:var(--md-code-bg-color); }
+.python-cell__toolbar { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:.65rem .85rem; border-bottom:1px solid var(--python-border); }
+.python-cell__label { font-size:.78rem; font-weight:650; }
+.python-cell__toolbar button { padding:.4rem .75rem; border:0; border-radius:.45rem; background:var(--python-accent); color:white; font-size:.78rem; font-weight:650; cursor:pointer; }
+.python-cell__toolbar button:disabled { cursor:wait; opacity:.65; }
+.python-cell textarea { display:block; width:100%; min-height:5rem; padding:1rem; resize:vertical; border:0; outline-offset:-2px; background:transparent; color:var(--md-code-fg-color); font-family:var(--md-code-font-family); font-size:.82rem; line-height:1.6; tab-size:4; }
+.python-cell__output { min-height:2.6rem; margin:0; padding:.85rem 1rem; border-top:1px solid var(--python-border); background:color-mix(in srgb,var(--md-default-bg-color) 65%,transparent); color:var(--md-default-fg-color); font-size:.8rem; white-space:pre-wrap; overflow-wrap:anywhere; }
+@media(max-width:600px) { .python-cell__toolbar { align-items:flex-start; } }
