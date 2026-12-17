@@ -140,7 +140,7 @@ Assim, para disponibilizar novos conteúdos:
 
 O GitHub Actions executará a compilação e, se tudo ocorrer corretamente, atualizará o site automaticamente.
 
-**Importante:** os códigos Python são executados no navegador do estudante. A execução não envia automaticamente as respostas ao professor, e nem todos os pacotes Python convencionais são compatíveis com o Pyodide.
+**Importante:** os códigos Python são executados no navegador do estudante e nem todos os pacotes Python convencionais são compatíveis com o Pyodide.
 
 ## Endereço do site
 
