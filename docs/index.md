@@ -16,6 +16,6 @@ Aqui você encontrará explicações teóricas, exemplos de programação e exer
 3. Clique em **Executar**.
 4. Observe a saída e experimente outras entradas.
 
-> **Dica:** não tenha medo de modificar os exemplos. Errar, observar a mensagem de erro e tentar novamente faz parte do aprendizado.
+
 
 Os exemplos são executados no próprio navegador usando [Pyodide](https://pyodide.org/). Na primeira execução, o ambiente Python precisa ser carregado.
